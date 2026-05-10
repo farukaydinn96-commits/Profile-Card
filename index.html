@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faruk Aydın | Profil & İletişim</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="main-container">
+      <section class="profile-card">
+        <div class="card-header"></div>
+        <img src="./images/faruk.jpg" alt="Faruk Aydın" class="profile-img" />
+        <h1>Faruk Aydın</h1>
+        <p class="job-title">Fullstack Developer Student</p>
+        <p class="description">
+          A prospective software developer who is constantly improving
+          themselves and generating creative solutions.
+        </p>
+        <div class="skills">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+        </div>
+      </section>
+
+      <section class="contact-form">
+        <h2>Bize Ulaşın</h2>
+        <form>
+          <div class="form-group">
+            <label for="name">Adınız Soyadınız</label>
+            <input type="text" id="name" placeholder="Adınızı girin" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-posta Adresiniz</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="ornek@mail.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Mesajınız</label>
+            <textarea
+              id="message"
+              rows="4"
+              placeholder="Mesajınızı buraya yazın..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Gönder</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
